@@ -475,7 +475,8 @@ Client exiting...
 
 ## Output
 
-<!-- Student: paste your output screenshots here (server terminal and client terminal), e.g. ![Output Image](output.png) -->
+<img width="833" height="502" alt="image" src="https://github.com/user-attachments/assets/4ff5f00e-d059-4ac5-8439-dc85a11e01e7" />
+
 
 <br>
 <br>
