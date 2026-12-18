@@ -134,7 +134,7 @@ Parent PID = 146
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="832" height="500" alt="image" src="https://github.com/user-attachments/assets/d1959707-dd7d-412e-b26c-8bdf78b89782" />
 
 <br>
 <br>
