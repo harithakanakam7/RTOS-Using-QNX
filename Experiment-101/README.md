@@ -112,8 +112,10 @@ Parent PID = 265
 ---
 
 ## Output
+<img width="818" height="478" alt="image" src="https://github.com/user-attachments/assets/c5439bda-608b-49bb-94f0-f3d2edb7a1a8" />
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+
+
 
 <br>
 <br>
