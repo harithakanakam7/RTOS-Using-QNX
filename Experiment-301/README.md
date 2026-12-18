@@ -167,7 +167,8 @@ Result received = 20
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="830" height="498" alt="image" src="https://github.com/user-attachments/assets/154dc513-f1a7-4760-b960-9c657dcd60d1" />
+
 
 <br>
 <br>
