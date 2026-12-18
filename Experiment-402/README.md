@@ -102,7 +102,8 @@ Interrupt received!
 
 ## Output
 
-<!-- Student: paste your output screenshot here, e.g. ![Output Image](output.png) -->
+<img width="826" height="483" alt="image" src="https://github.com/user-attachments/assets/0a84e900-a25a-4669-819c-5055d286d80d" />
+
 
 <br>
 <br>
